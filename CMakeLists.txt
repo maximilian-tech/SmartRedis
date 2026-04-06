@@ -113,6 +113,7 @@ ExternalProject_Add(redis++
                -DREDIS_PLUS_PLUS_BUILD_SHARED=OFF
                -DCMAKE_POSITION_INDEPENDENT_CODE:BOOL=true
                -DCMAKE_INSTALL_PREFIX:PATH=${CMAKE_INSTALL_PREFIX}
+               -DCMAKE_POLICY_VERSION_MINIMUM=3.5
     DEPENDS hiredis  # Add hiredis as a dependency
 )
 
